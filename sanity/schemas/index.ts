@@ -17,4 +17,8 @@ import eventCategory from './eventCategory'
 import eventCity from './eventCity'
 import eventCountry from './eventCountry'
 
-export const schemaTypes = [hero, product, testimonial, socialProof, legalPage, page, navCategory, footerCategory, blogCategory, blogPost, comparison, caseStudy, pricing, lead, event, eventCategory, eventCity, eventCountry]
+// Content types, stored in the public "production" dataset. Leads are kept out
+// on purpose: they contain personal data and live in the private dataset.
+export const schemaTypes = [hero, product, testimonial, socialProof, legalPage, page, navCategory, footerCategory, blogCategory, blogPost, comparison, caseStudy, pricing, event, eventCategory, eventCity, eventCountry]
+
+export const leadSchemaTypes = [lead]

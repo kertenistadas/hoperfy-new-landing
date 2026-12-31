@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { LEADS_DATASET } from '@/lib/sanityLeads'
 
 export const dynamic = 'force-dynamic'
 
@@ -70,7 +71,7 @@ export async function POST(req: NextRequest) {
     }
 
     const response = await fetch(
-      `https://${process.env.NEXT_PUBLIC_SANITY_PROJECT_ID}.api.sanity.io/v2024-01-01/data/mutate/${process.env.NEXT_PUBLIC_SANITY_DATASET}`,
+      `https://${process.env.NEXT_PUBLIC_SANITY_PROJECT_ID}.api.sanity.io/v2024-01-01/data/mutate/${LEADS_DATASET}`,
       {
         method: 'POST',
         headers: {
